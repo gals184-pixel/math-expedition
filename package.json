@@ -1,0 +1,15 @@
+{
+  "name": "math-expedition",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "audio": "node scripts/audio.mjs",
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "esbuild": "^0.28.2"
+  }
+}
